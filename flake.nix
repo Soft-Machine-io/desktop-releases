@@ -14,7 +14,7 @@
       # cut automatically per main-branch commit — this pin tracks the
       # latest version update.sh was run against, not necessarily the
       # newest release.
-      version = "0.2.301";
+      version = "0.2.302";
       base = "https://github.com/Soft-Machine-io/desktop-releases/releases/download/v${version}";
 
       # Per-system release artifact and its sha256. The desktop CI ships no
@@ -25,11 +25,11 @@
       artifacts = {
         "x86_64-linux" = {
           name = "Soft-Machine-linux-x86_64.AppImage";
-          hash = "sha256-yYWH6arkzsQc9R9jzM8pUJ9dtVGC6a301wpyDaGbBjE=";
+          hash = "sha256-OLEk/StTfbYAoJ8cV7zA/vmM3mViPy4Xm7Gq7/NdQ5U=";
         };
         "aarch64-darwin" = {
           name = "Soft-Machine-macos-arm64.dmg";
-          hash = "sha256-Ge6NsaEtf6AJZ9kuVPTT+afWPvhEEHnbsJJr9rqk6+0=";
+          hash = "sha256-5YKJYRL587MuNasFsVHI7cJkqo3a7Z+i58TIqVVim2o=";
         };
       };
 
